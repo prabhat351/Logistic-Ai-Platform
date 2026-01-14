@@ -1,0 +1,31 @@
+# FastAPI and Server
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+pydantic==2.5.3
+pydantic-settings==2.1.0
+python-multipart==0.0.6
+
+# LangChain and LangGraph
+langchain==0.1.0
+langchain-openai==0.0.5
+langchain-core==0.1.10
+langgraph==0.0.26
+
+# Azure OpenAI
+openai==1.6.1
+
+# MongoDB
+motor==3.3.2
+pymongo==4.6.1
+
+# Utilities
+python-dotenv==1.0.0
+httpx==0.26.0
+aiohttp==3.9.1
+
+# Security
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+
+# Logging
+structlog==24.1.0
